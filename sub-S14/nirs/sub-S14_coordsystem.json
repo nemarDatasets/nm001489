@@ -1,0 +1,25 @@
+{
+  "NIRSCoordinateSystem": "CapTrak",
+  "NIRSCoordinateSystemDescription": "The X-axis goes from the left preauricular point (LPA) through the right preauricular point (RPA). The Y-axis goes orthogonally to the X-axis through the nasion (NAS). The Z-axis goes orthogonally to the XY-plane through the vertex of the head. This corresponds to a \"RAS\" orientation with the origin of the coordinate system approximately between the ears. See Appendix VIII in the BIDS specification.",
+  "NIRSCoordinateUnits": "m",
+  "AnatomicalLandmarkCoordinates": {
+    "NAS": [
+      0.005087390750209419,
+      0.07860496280949594,
+      -0.03520262698708399
+    ],
+    "LPA": [
+      -0.08313738108664796,
+      -0.03051646009150355,
+      -0.04139171975493656
+    ],
+    "RPA": [
+      0.08688411415606782,
+      -0.02707505643304975,
+      -0.04119648349642529
+    ]
+  },
+  "AnatomicalLandmarkCoordinateSystem": "CapTrak",
+  "AnatomicalLandmarkCoordinateUnits": "m",
+  "AnatomicalLandmarkDescription": "Optodes and fiducials (left/right pre-auricular, nasion) were digitized with 3D Infrared Scanning"
+}

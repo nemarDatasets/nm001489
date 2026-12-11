@@ -1,0 +1,32 @@
+{
+  "participant_id": {
+    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+  },
+  "sex": {
+    "Description": "Biological sex of the participant",
+    "Levels": {
+      "F": "female",
+      "M": "male"
+    }
+  },
+  "hand": {
+    "Description": "Handedness of the participant",
+    "Levels": {
+      "R": "right",
+      "L": "left",
+      "A": "ambidextrous"
+    }
+  },
+  "PTA_dBHL": {
+    "Description": "Pure-tone average (PTA) hearing thresholds (in decibel hearing level (dB HL)) at 500, 1000, 2000, and 4000 Hz"
+  },
+  "SRT_dBSNR": {
+    "Description": "Speech reception threshold (SRT) in 65 dB sound pressure level background noise"
+  },
+  "WRS": {
+    "Description": "Word recognition score (WRS) according to the Freiburg monosyllabic word test at 65 dB sound pressure level"
+  },
+  "age_group": {
+    "Description": "Age or age range as given in the source (not numeric for every subject)"
+  }
+}

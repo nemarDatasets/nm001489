@@ -1,0 +1,53 @@
+{
+  "NIRSCoordinateSystem": "fsaverage",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's talairach.xfm is the identity, so these are also MNI305 coordinates; MNI152 coordinates reported by a source were used as reported (MNI152 and MNI305 differ by a few millimetres).",
+  "NIRSCoordinateProcessingDescription": "T2: landmarks nasion/LPA/RPA (nasion FID-anchor, lpa FID-anchor, rpa FID-anchor) define the head frame, optodes as given; head -> fsaverage MRI by mne.coreg.Coregistration(fiducials=\"auto\").fit_fiducials (rigid, nasion weight 10, LPA/RPA 1, no scaling) (median scalp distance 5.8 mm; default candidate \"declared CapTrak head frame, optodes as given; head -> fsaverage MRI w\" 21.5 mm; frame chosen once for all montages of the dataset (median over montages))",
+  "ProvenanceTier": "T2",
+  "Heuristic": false,
+  "MontageID": "me404ee4ea94aa4a1",
+  "MontageChannels": "montages/me404ee4ea94aa4a1_channels.tsv",
+  "RecordingsDescribed": 1,
+  "MontagesAmongRecordings": 1,
+  "SourceOptodesFile": "sub-C24/nirs/sub-C24_optodes.tsv",
+  "SourceCoordsystemFile": "sub-C24/nirs/sub-C24_coordsystem.json",
+  "SourceNIRSCoordinateSystem": "CapTrak",
+  "SourceRecording": "sub-C24/nirs/sub-C24_task-full_nirs.snirf",
+  "TransformRecordingUnitsToFsaverageMm": [
+    [
+      0.999923,
+      -0.012406,
+      -0.000705,
+      -2.083892
+    ],
+    [
+      0.012406,
+      0.999923,
+      -4e-06,
+      3.022234
+    ],
+    [
+      0.000705,
+      -5e-06,
+      1.0,
+      0.171402
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "TransformNote": "4x4 affine from the coordinates as stored in the SNIRF probe (T6: the source probe file), before LengthUnit, to fsaverage mm",
+  "UnitCheck": {
+    "status": "declared",
+    "multiplier": 1.0,
+    "near_median_mm": 28.14,
+    "median_mm": 28.517,
+    "frac_short": 0.0513
+  },
+  "SdDistanceProvenance": "recording positions, LengthUnit mm",
+  "FitRMSmm": null,
+  "GeneratedBy": "geomd0_v22"
+}

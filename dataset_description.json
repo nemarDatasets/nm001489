@@ -1,0 +1,44 @@
+{
+  "Name": "An fNIRS dataset for multimodal speech comprehension in normal hearing individuals and cochlear implant users",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Andras Balint",
+    "Wilhelm Wimmer",
+    "Christian Rummel",
+    "Marco Caversaccio",
+    "Stefan Weder"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5061/dryad.crjdfn3g9",
+    "https://doi.org/10.1038/s41597-025-05654-w"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "6dba2e8e1e",
+      "CodeURL": "https://github.com/nemarDatasets/nm000773/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5061/dryad.crjdfn3g9",
+      "DOI": "10.5061/dryad.crjdfn3g9",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41597-025-05654-w).",
+  "EthicsApprovals": [
+    "received approval from the local ethics committee (KEK-Bern, BASED-ID 2020-02978)"
+  ],
+  "Funding": [
+    "Wonderland Foundation",
+    "Gottfried und Julia Bangerter-Rhyner Foundation",
+    "UniBern Research Foundation",
+    "Gottfried und Julia Bangerter-Rhyner-Stiftung",
+    "Wonderland Foundation, UniBern Research Foundation"
+  ],
+  "Version": "1.0.0"
+}
