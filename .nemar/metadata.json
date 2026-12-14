@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "An fNIRS dataset for multimodal speech comprehension in normal hearing individuals and cochlear implant users",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 72 participants, 46 cochlear implant users and 26 normal-hearing controls, performing a multimodal speech comprehension task. The task used audio, visual and audiovisual conditions. Data were acquired with a Shimadzu FOIRE-3000 system covering temporal, occipital and prefrontal regions, and are provided in BIDS-NIRS format with SNIRF files. The dataset supports research on cortical speech processing and rehabilitation outcomes in cochlear implant users.",
+  "methods_description": "Recordings were acquired with a Shimadzu FOIRE-3000 fNIRS system (16 sources, 16 detectors, 39 source-detector pairs, wavelengths 780/805/830 nm, ~14.3 Hz sampling). Participants performed a multimodal speech comprehension task (audio, visual, audiovisual) in ten blocks. Optode positions were digitized with a 3D scanner.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Andras Balint": {
       "orcid": "0000-0002-7904-0384",
@@ -24,6 +29,26 @@
     },
     "Stefan Weder": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "cochlear implant"
+    },
+    {
+      "term": "speech comprehension"
+    },
+    {
+      "term": "multimodal speech perception"
+    },
+    {
+      "term": "hearing loss"
+    },
+    {
+      "term": "auditory cortex"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.crjdfn3g9",
@@ -63,14 +88,11 @@
       "funder_name": "Wonderland Foundation, UniBern Research Foundation"
     }
   ],
-  "title": "An fNIRS dataset for multimodal speech comprehension in normal hearing individuals and cochlear implant users",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "1.55 GB (73 files)"
   ],
@@ -79,33 +101,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 72 participants, 46 cochlear implant users and 26 normal-hearing controls, during a multimodal speech comprehension task. The task presented audio, visual and audiovisual speech in ten blocks. It supports research into cortical speech processing and rehabilitation outcomes in cochlear implant users. Data were recorded with a Shimadzu FOIRE-3000 system and are organized in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "Recordings were acquired with a Shimadzu FOIRE-3000 fNIRS system (16 sources, 16 detectors, 3 short channels, 780/805/830 nm, about 14 Hz). Optode positions were digitized with a 3D scanner. The cap layout left room for the cochlear implant transmitter. Participants performed a multimodal (audio, visual, audiovisual) speech comprehension task in ten blocks.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Cochlear Implants",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
-    },
-    {
-      "term": "speech comprehension"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "multimodal speech perception"
-    },
-    {
-      "term": "hearing loss"
-    }
-  ],
-  "source_hash": "6dd72bcc1fc95bbc0e0cadd3e8f55377be51b1ba8046616b4f21960c97bc666c"
+  "source_hash": "97be5879c11d95b15e87b4af38d1202399fcf7716ffa6f0e049dda97a015dc8c"
 }
