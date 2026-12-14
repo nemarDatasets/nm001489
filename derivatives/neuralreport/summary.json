@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
   "generated_at": "2026-12-11T20:52:25+00:00",
-  "dataset_id": "s05_nm000773",
+  "dataset_id": "nm001489",
   "dataset_title": "An fNIRS dataset for multimodal speech comprehension in normal hearing individuals and cochlear implant users",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
