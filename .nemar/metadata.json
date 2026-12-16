@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An fNIRS dataset for multimodal speech comprehension in normal hearing individuals and cochlear implant users",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 72 participants, 46 cochlear implant users and 26 normal-hearing controls, performing a multimodal speech comprehension task. The task used auditory, visual and audiovisual stimuli. Recordings were made with a Shimadzu FOIRE-3000 system over temporal, occipital and prefrontal regions. The data are provided in BIDS-NIRS format (SNIRF) to support research on cortical speech processing and rehabilitation in cochlear implant users.",
-  "methods_description": "fNIRS was recorded with a Shimadzu FOIRE-3000 system (16 sources, 16 detectors, 39 source-detector pairs, 780/805/830 nm, about 14 Hz sampling) including short-separation channels. Participants completed a ten-block speech comprehension task with auditory, visual and audiovisual conditions. Optode positions were digitized with a 3D scanner.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 72 participants, 46 cochlear implant users and 26 normal-hearing controls, during a multimodal speech comprehension task. The task used audio, visual and audiovisual speech conditions. Recordings were acquired with a Shimadzu FOIRE-3000 system covering temporal, occipital and prefrontal regions. The data are provided in BIDS-NIRS format (SNIRF) to support research on cortical speech processing and rehabilitation after cochlear implantation.",
+  "methods_description": "fNIRS was recorded with a Shimadzu FOIRE-3000 system (16 sources, 16 detectors, 39 source-detector pairs, wavelengths 780/805/830 nm, about 14 Hz sampling rate, 3 short channels). Participants performed a block-design speech comprehension task with audio, visual and audiovisual conditions. Optode positions were digitized with a 3D scanner.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,20 +40,13 @@
       "term": "speech comprehension"
     },
     {
-      "term": "Hearing"
+      "term": "multimodal speech perception"
     },
     {
-      "term": "audiovisual speech"
+      "term": "hearing loss"
     },
     {
-      "term": "Cochlear Implants",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "auditory cortex"
     }
   ],
   "related_identifiers": [
@@ -111,5 +104,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "97be5879c11d95b15e87b4af38d1202399fcf7716ffa6f0e049dda97a015dc8c"
+  "source_hash": "2a0edab599ecebd6c5954b5a0d1ad31154b5da89e81b7d37ac055d2d0df38d40"
 }
