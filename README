@@ -69,7 +69,6 @@ Andras Balint, Wilhelm Wimmer, Christian Rummel, Marco Caversaccio, Stefan Weder
 
 ## Source data, conversion provenance and quality checks
 
-- **Conversion provenance**: Built directly from the upstream Dryad SNIRF files and BIDS sidecars (`doi:10.5061/dryad.crjdfn3g9`) using Python (`h5py`) as described in `## Conversion` above. No standalone `code/` directory or local executable pipeline scripts are redistributed in this repository.
 - **Quality checks**: All `72` SNIRF files open with `mne.io.read_raw_snirf` (`14.2857 Hz`, `117` channels across `39` source-detector pairs x `3` wavelengths `780/805/830 nm`). Automated QC output is stored under `derivatives/neuralreport/`.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.1038/s41597-025-05654-w
 
