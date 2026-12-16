@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An fNIRS dataset for multimodal speech comprehension in normal hearing individuals and cochlear implant users",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 72 participants, 46 cochlear implant users and 26 normal-hearing controls, during a multimodal speech comprehension task. The task used audio, visual and audiovisual speech conditions. Recordings were acquired with a Shimadzu FOIRE-3000 system covering temporal, occipital and prefrontal regions. The data are provided in BIDS-NIRS format (SNIRF) to support research on cortical speech processing and rehabilitation after cochlear implantation.",
-  "methods_description": "fNIRS was recorded with a Shimadzu FOIRE-3000 system (16 sources, 16 detectors, 39 source-detector pairs, wavelengths 780/805/830 nm, about 14 Hz sampling rate, 3 short channels). Participants performed a block-design speech comprehension task with audio, visual and audiovisual conditions. Optode positions were digitized with a 3D scanner.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 72 participants, 46 cochlear implant users and 26 normal-hearing controls, during a multimodal speech comprehension task. The task presented audio, visual and audiovisual speech stimuli. Cortical activity was recorded over temporal, occipital and prefrontal regions. The data are provided in BIDS-NIRS format as SNIRF files to support research on cortical speech processing and speech rehabilitation after cochlear implantation.",
+  "methods_description": "Recordings used a Shimadzu FOIRE-3000 system with 16 sources and 16 detectors (39 source-detector pairs plus short channels) at wavelengths of 780, 805 and 830 nm, sampled at about 14 Hz. Participants performed a speech comprehension task with audio, visual and audiovisual conditions in ten blocks. Optode positions were digitized with a 3D scanner.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,10 +40,10 @@
       "term": "speech comprehension"
     },
     {
-      "term": "multimodal speech perception"
+      "term": "Hearing"
     },
     {
-      "term": "hearing loss"
+      "term": "multimodal speech perception"
     },
     {
       "term": "auditory cortex"
@@ -104,5 +104,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2a0edab599ecebd6c5954b5a0d1ad31154b5da89e81b7d37ac055d2d0df38d40"
+  "source_hash": "9bc8225bf290813d77a54b8d9255de117d7951c2ca6b1d944ee247e02b40815a"
 }
